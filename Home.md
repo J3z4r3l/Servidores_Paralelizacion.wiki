@@ -5,6 +5,8 @@ Usar algun servicio de cómputo en la nube que permita usar como sistema operati
 
 Desarrolle un reporte en github con cada paso en la configuración del servicio solicitado, así como en la ejecución y descarga de archivos de los programas empleados.
 
+![image](https://user-images.githubusercontent.com/88802298/203858182-0a26f4f0-12f9-45e6-a98e-4e431eeaee18.png)
+
 ## Desarrollo 
 ### Act 1.1
 Empezaré por comparar la actividad 1.1 donde se realizo el calculo de Pi empezando con mi dispositivo y con una compartiva usando tablas en excel podré ver una comparación clara entre la nuve y mi dispositivo 
@@ -40,5 +42,8 @@ En este caso se observa mucho mejor como la maquina virtual presenta un mejor re
 ## Conclusión 
 De acuerdo a las especifiaciones de la maquina virtual y de mi laptop ambas tiene 8 gb de ram sin embargo, la pregunta es.. ¿Qué hace más veloz a mi al servidor de google?
 Esto se debe por el sistema operativo ya que mientras mi dispositivo, si bien cuenta con la misma cantidad de ram tiene otras operaciones en segundo plano lo que hace que a veces pueda ser un poco más lento, y la maquina virtual ocupa todos sus recursos para completar una unica tarea que se le solicita  
+
+![image](https://user-images.githubusercontent.com/88802298/203858055-e8fba6ff-f139-4605-b808-57d3e7e4f2dc.png)
+![image](https://user-images.githubusercontent.com/88802298/203858074-f4efe1ce-4a96-4783-94b7-2bfb2c8575c0.png)
 
 
